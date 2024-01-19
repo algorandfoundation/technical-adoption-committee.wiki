@@ -27,6 +27,6 @@
 
 ## Working Groups
 
-- **ARC-54**: Discussions and developments.
-- **ARC-58**: Development and implementation.
+- **ARC-58**: Discussions and developments.
+- **ARC-54**: Development and implementation.
 - Opt-in workaround discussion with **Algorand Technologies**.
