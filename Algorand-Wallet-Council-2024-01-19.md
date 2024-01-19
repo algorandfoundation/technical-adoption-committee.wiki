@@ -21,9 +21,11 @@
     - Action: The pull requests need to be reviewed before moving forward.
 
 - **ARC-58 Plugin-Based Account Abstraction**:
-    - Tech Radar is open for pull request.
-    - Usage: Will be used by the Algorand Technical Committee.
-    - Reference: [GitHub - Technical Adoption Committee](https://github.com/algorandfoundation/technical-adoption-committee)
+
+- ** Tech radar :
+    - Tech Radar is open for pull request [GitHub - Technical Adoption Committee](https://github.com/algorandfoundation/technical-adoption-committee)
+    - It will be used by the technical adoption committee to move standards forwards
+
 
 ## Working Groups
 
