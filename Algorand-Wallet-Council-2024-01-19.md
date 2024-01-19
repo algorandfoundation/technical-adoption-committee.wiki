@@ -9,22 +9,24 @@
 
 ## Actions
 
-- **ARC-54 Burning ASA**:
-    - Status: Put to the last call.
+- **[ARC-54](https://github.com/algorandfoundation/ARCs/blob/main/ARCs/arc-0054.md) Burning ASA**:
+    - Action: Put to Status to last call.
     - Deadline: Finalization by 2nd of February 2024.
 
-- **ARC-55 On-Chain Storage/Transfer of Msig, Txn, Sig**:
-    - Wallets (Defly, Daffi, Pera) will coordinate to implement this feature simultaneously.
-    - Note: Need to find a cool name for this feature.
+- **[ARC-55](https://github.com/algorandfoundation/ARCs/pull/274) On-Chain Storage/Transfer of Msig, Txn, Sig**:
+    - Action: Wallets (Defly, Daffi, Pera) will coordinate to implement this feature simultaneously.
+    - Note: We need to find a cool name for this feature.
 
-- **ARC-27 Web Extension Wallet Interface**:
+- **[ARC-27](https://github.com/algorandfoundation/ARCs/pull/272) Web Extension Wallet Interface**:
     - Action: The pull requests need to be reviewed before moving forward.
 
-- **ARC-58 Plugin-Based Account Abstraction**:
+- **[ARC-58](https://github.com/algorandfoundation/ARCs/pull/269) Plugin-Based Account Abstraction**:
+    - Action: The pull requests need to be reviewed before moving forward.
+    - Discussion around the potential usage to prevent opt-in 
 
-- **Tech-Radar**:
+- **[Tech-Radar](https://tech-radar.algorand.foundation/)**:
     - Tech Radar is open for pull request [GitHub - Technical Adoption Committee](https://github.com/algorandfoundation/technical-adoption-committee)
-    - It will be used by the technical adoption committee to move standards forwards
+    - The technical adoption committee will use it to move standards forwards
 
 
 ## Working Groups
