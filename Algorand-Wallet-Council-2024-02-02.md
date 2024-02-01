@@ -9,7 +9,7 @@
 5. **ARC-113** - Pull request [GitHub - ARC-113](https://github.com/algorandfoundation/ARCs/pull/266)
 6. Open discussion on txn note spamming
 7. **ARC-58** - Pull request [GitHub - ARC-58](https://github.com/algorandfoundation/ARCs/pull/269)
-8. Finalization of **[ARC-54](https://github.com/algorandfoundation/ARCs/blob/main/ARCs/arc-0054.md)
+8. Finalization of [ARC-54](https://github.com/algorandfoundation/ARCs/blob/main/ARCs/arc-0054.md)
 
 ## Actions
 
