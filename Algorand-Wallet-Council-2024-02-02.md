@@ -31,10 +31,10 @@
     - Action: Pull requests need to be reviewed before moving forward.
     - Action: Add Flow Diagram
 
-- **[ARC-13](https://github.com/algorandfoundation/ARCs/pull/265) & [ARC-113](https://github.com/algorandfoundation/ARCs/pull/265) Decentralized identifiers/Verifiable Credentials ** 
+- **[ARC-13](https://github.com/algorandfoundation/ARCs/pull/265) & [ARC-113](https://github.com/algorandfoundation/ARCs/pull/265) Decentralized identifiers/Verifiable Credentials ** :
     - Action: Pull requests need to be reviewed before moving forward.
 
-- **[ARC-200](https://arc.algorand.foundation/ARCs/arc-0200) & [ARC-72](https://arc.algorand.foundation/ARCs/arc-0072) Smart Contract Token/NFTs
+- **[ARC-200](https://arc.algorand.foundation/ARCs/arc-0200) & [ARC-72](https://arc.algorand.foundation/ARCs/arc-0072) Smart Contract Token/NFTs**:
     - Action: Add reference implementation to both ARCs
 
 
