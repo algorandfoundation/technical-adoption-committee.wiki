@@ -13,7 +13,7 @@
 9. ~~Open discussion on txn note spamming~~
 
 ## Actions
-- **Tech Committee:
+- **Tech Committee**:
     - Action: Added to the [Tech Radar](tech-radar.algorand.foundation) to [ARC HomePage](https://arc.algorand.foundation/)
     - Action: [Presentation/ How to Apply to the Committee](https://26119259.fs1.hubspotusercontent-eu1.net/hubfs/26119259/Algorand%20Wallet%20Council%20&%20Algorand%20Technical%20Adoption%20Committee%20(1).pdf)
 
