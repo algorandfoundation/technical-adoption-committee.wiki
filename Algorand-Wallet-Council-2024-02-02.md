@@ -45,5 +45,5 @@
 - **[ARC-55](https://github.com/algorandfoundation/ARCs/pull/274) On-Chain Storage/Transfer of Msig, Txn, Sig**:
     - Wallets
 
-- **[ARC-13](https://github.com/algorandfoundation/ARCs/pull/265) & [ARC-113](https://github.com/algorandfoundation/ARCs/pull/265) Decentralized identifiers/Verifiable Credentials ** 
+- **[ARC-13](https://github.com/algorandfoundation/ARCs/pull/265) / [ARC-113](https://github.com/algorandfoundation/ARCs/pull/265) Decentralized identifiers/Verifiable Credentials ** 
     - GoPlausible / AF
