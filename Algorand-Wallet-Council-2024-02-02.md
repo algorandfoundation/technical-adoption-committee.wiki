@@ -48,4 +48,4 @@
 - **[ARC-13](https://github.com/algorandfoundation/ARCs/pull/265) / [ARC-113](https://github.com/algorandfoundation/ARCs/pull/265) Decentralized identifiers/Verifiable Credentials** :
     - GoPlausible / AF
 
-- **[ARC-31](https://github.com/algorandfoundation/ARCs/pull/160) Authentication with Algorand accounts **
+- **[ARC-31](https://github.com/algorandfoundation/ARCs/pull/160) Authentication with Algorand accounts**
