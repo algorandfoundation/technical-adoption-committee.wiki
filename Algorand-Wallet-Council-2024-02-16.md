@@ -15,4 +15,4 @@
 
 ## Working Groups
 - Opt-in/ARC-58
-- Signing Bytes
+- Bytes Signing
