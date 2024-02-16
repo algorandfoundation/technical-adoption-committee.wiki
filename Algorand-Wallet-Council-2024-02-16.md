@@ -7,10 +7,11 @@
 * ARC-200/72 - Living - [ARC-200](https://arc.algorand.foundation/ARCs/arc-0200) & [ARC-72](https://arc.algorand.foundation/ARCs/arc-0072)
 
 ## Actions
-- New ARC Bytes Signing and ARC
+- New ARC Bytes Signing
 - ARC-58 Still needs review.
 - AF will reach out to VOI to discuss the implementation of the ARC-200/72 indexer in Conduit
 - ARC-55 We can move forward without text encryption. We will see later about the UX improvement.
+- We need a standard to share data between wallet and dApps
 
 ## Working Groups
 - Opt-in/ARC-58
