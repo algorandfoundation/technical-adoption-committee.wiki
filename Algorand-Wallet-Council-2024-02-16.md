@@ -1,0 +1,17 @@
+# Meeting Notes
+
+## Agenda
+* ARC-55 - DRAFT https://github.com/algorandfoundation/ARCs/pull/274
+* ARC-58 - PR https://github.com/algorandfoundation/ARCs/pull/269
+* ARC-31 - PR https://github.com/algorandfoundation/ARCs/pull/160
+* ARC-200/72 - Living - [ARC-200](https://arc.algorand.foundation/ARCs/arc-0200) & [ARC-72](https://arc.algorand.foundation/ARCs/arc-0072)
+
+## Actions
+- New ARC Bytes Signing and ARC
+- ARC-58 Still needs review.
+- AF will reach out to VOI to discuss the implementation of the indexer in Conduit
+- ARC-55 We can move forward without text encryption. We will see later about the UX improvement.
+
+## Working Groups
+- Opt-in/ARC-58
+- Signing Bytes
