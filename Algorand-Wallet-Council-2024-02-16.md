@@ -9,7 +9,7 @@
 ## Actions
 - New ARC Bytes Signing and ARC
 - ARC-58 Still needs review.
-- AF will reach out to VOI to discuss the implementation of the indexer in Conduit
+- AF will reach out to VOI to discuss the implementation of the ARC-200/72 indexer in Conduit
 - ARC-55 We can move forward without text encryption. We will see later about the UX improvement.
 
 ## Working Groups
