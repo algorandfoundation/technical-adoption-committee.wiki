@@ -8,7 +8,7 @@
 
 ## Actions
 - New ARC Bytes Signing
-- ARC-58 Still needs review.
+- ARC-58 Still needs to be review and discussed
 - AF will reach out to VOI to discuss the implementation of the ARC-200/72 indexer in Conduit
 - ARC-55 We can move forward without text encryption. We will see later about the UX improvement.
 - We need to think about a standard to share data between wallets and dApps
