@@ -11,7 +11,7 @@
 - ARC-58 Still needs review.
 - AF will reach out to VOI to discuss the implementation of the ARC-200/72 indexer in Conduit
 - ARC-55 We can move forward without text encryption. We will see later about the UX improvement.
-- We need a standard to share data between wallet and dApps
+- We need to think about a standard to share data between wallets and dApps
 
 ## Working Groups
 - Opt-in/ARC-58
