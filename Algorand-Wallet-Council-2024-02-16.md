@@ -18,4 +18,4 @@
 - Bytes Signing
 > Email subject for breakout groups will be labeled as follows:
 
-`[COUNCIL][BREAKOUTGROUP][SUPER SUBJECT][OPTIONAL Version] Subject of the case email`
+`[COUNCIL][BREAKOUTGROUP][SUPER SUBJECT][OPTIONAL Version] Email's subject`
