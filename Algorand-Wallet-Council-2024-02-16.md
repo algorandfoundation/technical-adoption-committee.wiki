@@ -16,3 +16,5 @@
 ## Working Groups
 - Opt-in/ARC-58
 - Bytes Signing
+> Email subject for breakout groups will be labeled as follows:
+> `[COUNCIL][BREAKOUTGROUP][SUPER SUBJECT][OPTIONAL Version] Subject of the case email`
