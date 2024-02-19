@@ -14,8 +14,8 @@
 - We need to think about a standard to share data between wallets and dApps
 
 ## Working Groups
-- Opt-in/ARC-58
-- Bytes Signing
+- Opt-in/ARC-58  https://forum.algorand.org/t/wallet-council-beakoutgroup-opt-in/11441
+- Bytes Signing  https://forum.algorand.org/t/wallet-council-beakoutgroup-byte-signing/11442
 > Email subject for breakout groups will be labeled as follows:
 
 `[COUNCIL][BREAKOUTGROUP][SUPER SUBJECT][OPTIONAL Version] Email's subject`
