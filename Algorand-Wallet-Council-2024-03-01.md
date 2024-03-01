@@ -18,5 +18,5 @@
 * Bytes Signing https://forum.algorand.org/t/wallet-council-beakoutgroup-byte-signing/11442
 * Share Data between wallets & dApps  https://forum.algorand.org/t/wallet-council-breakoutgroup-data-sharing-between-wallets-and-dapps/11576
 
-## Other
+## Ideas
 * New ARC to cover the cost for 0 Algo Address
