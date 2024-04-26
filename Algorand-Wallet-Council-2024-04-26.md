@@ -1,8 +1,6 @@
 # Meeting Notes
 
 ## Agenda
-- Multiple sites supporting ONLY Pera for some operations
-
 - ARC-31/60/80 Authentication / arbitrary data signing / JWT fast-path to authentication for all wallets
 https://github.com/algorandfoundation/ARCs/pull/160
 https://github.com/algorandfoundation/ARCs/pull/284
