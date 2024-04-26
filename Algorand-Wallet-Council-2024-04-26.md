@@ -12,12 +12,7 @@ https://github.com/algorandfoundation/ARCs/pull/160
 https://github.com/algorandfoundation/ARCs/pull/284
 https://github.com/algorandfoundation/ARCs/pull/293
 
-- ARC-61 BIP44 Algorand wallet recovery: https://github.com/algorandfoundation/ARCs/pull/294
-
-- ARC-59 ASA Vault Router: https://github.com/algorandfoundation/ARCs/pull/285
-
 ## Actions
+- Adding back multi-sig into ARC-60, then it will be merged as "DRAFT", and wallets agreed to start implementing it.
 
-
-## Working Groups
 
