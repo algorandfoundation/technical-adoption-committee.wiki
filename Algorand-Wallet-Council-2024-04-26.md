@@ -8,5 +8,5 @@ https://github.com/algorandfoundation/ARCs/pull/293
 
 ## Actions
 - Adding back multi-sig into ARC-60, then it will be merged as "DRAFT", and wallets agreed to start implementing it.
-
+- "living ARC” for JSON schemas and signing scopes
 
