@@ -11,7 +11,7 @@
 
 Scope and Use Cases:
 - ARC-60 might not need to be used for FIDO and passkeys.
-- Debate on whether to include additional scopes like LogicSig and ARCS31 (equivalent to sign with Ethereum) based on concrete use cases.
+- Debate on whether to include additional scopes like LogicSig and ARC-31 based on concrete use cases.
 - Work on emphasizing the three main questions for schemas: parsing, validating, and serializing.
 
 Future Extensions and Community Input:
