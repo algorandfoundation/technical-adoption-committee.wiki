@@ -19,7 +19,7 @@ Future Extensions and Community Input:
 - Encouragement for the community to provide input on additional use cases and schemas that need support.
 
 Compatibility and Adoption:
-- A way to display which standard is needed for dApps/Wallet is needed (DevPortal?). (ARC repo is to cumbersome for new commers)
+- A way to display which standard is needed for dApps/Wallet (DevPortal?). (ARC repo is to cumbersome for new comers)
 - A compatibility matrix is important to display wallet implementation of standards. https://arc.algorand.foundation/wallets
 - Proposal to revamp the compatibility matrix to list wallets and provide a minimum standard for compliance clearly. (eg https://www.cardano-caniuse.io/)
 
