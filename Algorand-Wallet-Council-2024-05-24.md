@@ -34,6 +34,5 @@ All Participants:
 - Continue refining the test suite for ARC-60.
 
 ### ARC Process
-Implementation and Testing:
 - Suggestion to make the ARCS process strict by requiring concrete use cases and actual implementations before acceptance.
 
