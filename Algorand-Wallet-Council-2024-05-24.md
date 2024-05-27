@@ -5,10 +5,9 @@
 
 ## Discussion
 ### ARC-60
-Updates on the development of a test suite against ARC-60. https://github.com/deanstef/ARCs/pull/8 @ehanoc
-Importance of defining schemas and scopes for signing operations. https://github.com/deanstef/ARCs/pull/9 @k13n
-There is a need for a clear framework for signing structured data.
-Potential guardrails to ensure the security and simplicity of the signing process.
+* Updates on the development of a test suite against ARC-60. https://github.com/deanstef/ARCs/pull/8 @ehanoc
+* Importance of defining schemas and scopes for signing operations. https://github.com/deanstef/ARCs/pull/9 @k13n
+* There is a need for a clear framework for signing structured data.
 
 Scope and Use Cases:
 - ARC-60 might not need to be used for FIDO and passkeys.
