@@ -6,6 +6,7 @@ Scope and Use Cases:
 - ARC-60 should be used only for signing arbitrary data
 - Extensions will be needed to cover other use cases (Authentication, Lsig ..)
 - Encouragement for the community to provide input on additional use cases and schemas that need support.
+- Add test cases and implementations for proposed use cases to the ARC-60 framework.
 
 ### ARC-59 (Asa vault Router) https://github.com/algorandfoundation/ARCs/pull/285
 - Has been implemented by Pera and Defly
@@ -24,13 +25,3 @@ Scope and Use Cases:
 - Create an ARC library to help developers
 - Leverage the new dev portal to put relevant ARCs in front of developers (Wallet Matrix ..)
 
-
-### Actions
-Community Members:
-- Provide concrete use cases and input on necessary scopes and schemas.
-- Add test cases and implementations for proposed use cases to the ARC-60 framework.
-- Promote the adoption of ARC-60 within their respective applications and products.
-
-All Participants:
-- Engage with other wallet providers to ensure broad support and compliance with the new standards.
-- Continue refining the test suite for ARC-60.
