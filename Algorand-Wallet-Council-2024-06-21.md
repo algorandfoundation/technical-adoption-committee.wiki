@@ -12,4 +12,4 @@ Tests have been submitted; the PR was merged with the status `Last Call`.
 
 ### Overall discussion about how to handle new token emissions (e.g. USDC)
 - Using ARC-200 ( Need of indexer + working contract library + the ecosystem adaptation)
-- New ARC which uses the Reserve address and an application that stores information about the token emission
+- New ARC which uses the Reserve address and an application that stores information about the token
