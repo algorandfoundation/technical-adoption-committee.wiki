@@ -2,17 +2,13 @@
 
 ## Agenda
 
-1. Decipher Feedback 
-1. ARC-59 - Finalize [Application Router](https://github.com/algorandfoundation/ARCs/blob/main/ARCs/arc-0059.md)
-1. ARC-58 - Pull request [Account Abstraction](https://github.com/algorandfoundation/ARCs/pull/269)
-1. ARC-60 - Pull request [Data Signing Api](https://github.com/algorandfoundation/ARCs/pull/284)
+1. ARC-62 - Pull Request Review [ASA Circulating supply](https://github.com/algorandfoundation/ARCs/pull/302)
+1. ARC-63 - Pull request Draft [Delegated multisig-account](https://github.com/algorandfoundation/ARCs/pull/303)
+1. ARC-2  - Pull request Draft [How to handle ARC data inside a note](https://github.com/algorandfoundation/ARCs/pull/304)
 
 ## Discussion
-1. Reserve supply ASA 
+- ARC-62 is straightforward and should be easy to move forward. The only blocking point is updating ARC-2 
+- ARC-63 Presentation and food for thought on leveraging the lsig to have a Smart-Account by combining it with Msig. There is no real implementation yet.
 
 ## Actions
-
-## Working Groups
-- **[ARC-58] **
-- **[ARC-60] **
-- **[ARC- Reserve supply ASA] ** 
+- We need to define the transaction notes for ARCs in general by updating ARC-2
