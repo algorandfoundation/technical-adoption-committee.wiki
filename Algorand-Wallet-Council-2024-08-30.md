@@ -1,6 +1,6 @@
 # Meeting Notes
 
-## Actions
+## Agenda
 1. Deprecating:
 [ARC-6: Algorand Wallet Address Discovery API](https://github.com/algorandfoundation/ARCs/blob/main/ARCs/arc-0006.md)
 [ARC-7: Algorand Wallet Post Transactions API](https://github.com/algorandfoundation/ARCs/blob/main/ARCs/arc-0007.md)
@@ -14,3 +14,5 @@
 Why? The deprecation of certain ARCs should streamline the requirements for onboarding new members in our ecosystem. The goal is to consolidate and simplify to better align with the ecosystem's current and future needs.
 
 2. Finalizing ARC-59
+
+## Actions
