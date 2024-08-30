@@ -1,7 +1,7 @@
 # Meeting Notes
 
 ## Actions
-1. Deprecating:
+1. [Deprecating non-used ARCs](https://github.com/algorandfoundation/ARCs/pull/306):
 - [ARC-6: Algorand Wallet Address Discovery API](https://github.com/algorandfoundation/ARCs/blob/main/ARCs/arc-0006.md)
 - [ARC-7: Algorand Wallet Post Transactions API](https://github.com/algorandfoundation/ARCs/blob/main/ARCs/arc-0007.md)
 - [ARC-8: Algorand Wallet Sign and Post API](https://github.com/algorandfoundation/ARCs/blob/main/ARCs/arc-0008.md)
@@ -16,5 +16,5 @@ Why? The deprecation of certain ARCs should streamline the requirements for onbo
 - [ARC-76: Password Account](https://github.com/algorandfoundation/ARCs/blob/main/ARCs/arc-0076.md) Security concerns were raised, and we still need to find another version that can not be subject to attacks
 
 
-3. Finalizing ARC-59
+3. [Finalizing ARC-59](https://github.com/algorandfoundation/ARCs/pull/308)
 - Pera will open their implementation and we will finalize the ARC the 13/09/2024
