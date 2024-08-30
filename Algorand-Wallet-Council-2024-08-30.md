@@ -13,7 +13,7 @@
 Why? The deprecation of certain ARCs should streamline the requirements for onboarding new members in our ecosystem. The goal is to consolidate and simplify to better align with the ecosystem's current and future needs.
 
 2. On discussion:
-- [ARC-76: Password Account](https://github.com/algorandfoundation/ARCs/blob/main/ARCs/arc-0076.md) Security concerns were raised, and we still need to find another version that can not be subject to attacks
+- [ARC-76: Password Account](https://github.com/algorandfoundation/ARCs/blob/main/ARCs/arc-0076.md) Security concerns were raised, and we need to find another version that can not be subject to attacks
 
 
 3. [Finalizing ARC-59](https://github.com/algorandfoundation/ARCs/pull/308)
