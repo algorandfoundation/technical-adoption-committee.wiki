@@ -17,4 +17,4 @@ Why? The deprecation of certain ARCs should streamline the requirements for onbo
 
 
 3. [Finalizing ARC-59](https://github.com/algorandfoundation/ARCs/pull/308)
-- Pera will open their implementation and we will finalize the ARC the 13/09/2024
+- Pera will open their implementation, and we will finalize the ARC on 13/09/2024
