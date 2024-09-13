@@ -1,6 +1,6 @@
 # Meeting Notes
 
-## Action
+## Action & Discussions
 - Wallets needs to review this [ARC-27 Provider Message Schema](https://github.com/algorandfoundation/ARCs/pull/272)
 - Finalization of ASA Inbox Router [PR: Finalizing ARC-59](https://github.com/algorandfoundation/ARCs/pull/308)
 You can ask Pera to get access to a working version if you want to.
