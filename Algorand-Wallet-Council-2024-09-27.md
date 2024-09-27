@@ -11,7 +11,7 @@ We will have a similar approach to handling key registration Uri.
 NB: We will not modify Final ARCs; instead, they will be extended. ARC-0 will be updated to include appropriate naming for each ARC, emphasizing extensions (e.g., URI Scheme Transactions, URI Scheme App Call, URI Scheme Key Reg, etc.). In the future, they will be properly categorized on the developer portal to facilitate easier access.
 
 Next discussions:
-- Discuss OpenWallet Foundation libraries
+Discuss OpenWallet Foundation libraries
 - Current status of ecosystem wallets started using these libraries
 - What is the timeframe to support standards
-- Check if ARC58 is ready to move toward the review phase
+Check if ARC58 is ready to move toward the review phase
