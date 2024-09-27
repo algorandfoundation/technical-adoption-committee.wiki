@@ -15,4 +15,5 @@ NB: We will not modify Final ARCs; instead, they will be extended. ARC-0 will be
 Discuss OpenWallet Foundation libraries
 - Current status of ecosystem wallets started using these libraries
 - What is the timeframe to support standards
-- Check if ARC58 is ready to move toward the review phase
+
+Check if ARC58 is ready to move toward the review phase
