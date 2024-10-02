@@ -17,3 +17,4 @@ Discuss OpenWallet Foundation libraries
 - What is the timeframe to support standards
 
 Check if ARC58 is ready to move toward the review phase
+Finalize ARC62
