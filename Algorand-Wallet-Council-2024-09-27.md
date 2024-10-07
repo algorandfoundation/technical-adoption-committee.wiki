@@ -17,10 +17,10 @@ Discuss OpenWallet Foundation libraries
 - What is the timeframe to support standards
 
 Check if ARC58 is ready to move toward the review phase
+
 Finalize ARC62
 
 Naming for extension 
-arc-0026-a.md / arc-0026-b.md
+arc-0026-a.md / arc-0026-1.md
 Header "extend: 26"
 
-Keep in mind that for the devportal, I have a script that can generate almost everything we want for the guideline, 
