@@ -8,7 +8,7 @@ We encourage everyone to review this PR, as it appeared to reach a consensus dur
 • URI scheme ARC-26, https://github.com/algorandfoundation/ARCs/pull/310. Will be changed into an extension of ARC-26
 We will have a similar approach to handling key registration Uri.
 
-NB: We will not modify Final ARCs; instead, they will be extended. ARC-0 will be updated to include appropriate naming for each ARC, emphasizing extensions (e.g., URI Scheme Transactions, URI Scheme App Call, URI Scheme Key Reg, etc.). In the future, they will be properly categorized on the developer portal to facilitate easier access.
+NB: We will not modify Final ARCs; instead, they will be extended. We are still looking for the best option to do that.
 
 ## Next discussions:
 
