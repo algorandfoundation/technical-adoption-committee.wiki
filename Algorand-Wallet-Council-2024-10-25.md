@@ -1,9 +1,9 @@
 # Meeting Notes
 
 ## Discussions
-[ARC-78 URI scheme Key Reg] (https://github.com/algorandfoundation/ARCs/blob/main/ARCs/arc-0078.md)
-[ARC-79 URI scheme with App NoOp calls](https://github.com/algorandfoundation/ARCs/pull/319)
-[ARC-71 Soul-bound ASA NFT](https://github.com/algorandfoundation/ARCs/pull/179)
+- [ARC-78 URI scheme Key Reg] (https://github.com/algorandfoundation/ARCs/blob/main/ARCs/arc-0078.md)
+- [ARC-79 URI scheme with App NoOp calls](https://github.com/algorandfoundation/ARCs/pull/319)
+- [ARC-71 Soul-bound ASA NFT](https://github.com/algorandfoundation/ARCs/pull/179)
 
 Close Previous [ARC-31 Authentication](https://github.com/algorandfoundation/ARCs/pull/160)
 
