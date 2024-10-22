@@ -4,8 +4,8 @@
 - [ARC-78 URI scheme Key Reg] (https://github.com/algorandfoundation/ARCs/blob/main/ARCs/arc-0078.md)
 - [ARC-79 URI scheme with App NoOp calls](https://github.com/algorandfoundation/ARCs/pull/319)
 - [ARC-71 Soul-bound ASA NFT](https://github.com/algorandfoundation/ARCs/pull/179)
-
-- Should we close [ARC-31 Authentication](https://github.com/algorandfoundation/ARCs/pull/160) and wait for a new version relying on [ARC-60 arb data signing](https://github.com/algorandfoundation/ARCs/pull/313)?
+- [ARC-65 AVM Run Time Errors](https://github.com/algorandfoundation/ARCs/pull/315)
+- [ARC-62 ASA Circulating Supply](https://github.com/algorandfoundation/ARCs/blob/main/ARCs/arc-0062.md)
 
 ## Suggestion: 
 
