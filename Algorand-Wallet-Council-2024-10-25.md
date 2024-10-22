@@ -5,7 +5,7 @@
 - [ARC-79 URI scheme with App NoOp calls](https://github.com/algorandfoundation/ARCs/pull/319)
 - [ARC-71 Soul-bound ASA NFT](https://github.com/algorandfoundation/ARCs/pull/179)
 
-Close Previous [ARC-31 Authentication](https://github.com/algorandfoundation/ARCs/pull/160)
+- Close Previous [ARC-31 Authentication](https://github.com/algorandfoundation/ARCs/pull/160)
 
 ## Suggestion: 
 
