@@ -5,7 +5,7 @@
 - [ARC-79 URI scheme with App NoOp calls](https://github.com/algorandfoundation/ARCs/pull/319)
 - [ARC-71 Soul-bound ASA NFT](https://github.com/algorandfoundation/ARCs/pull/179)
 
-- Close Previous [ARC-31 Authentication](https://github.com/algorandfoundation/ARCs/pull/160)
+- Should we close [ARC-31 Authentication](https://github.com/algorandfoundation/ARCs/pull/160) and wait for a new version relying on [ARC-60 arb data signing](https://github.com/algorandfoundation/ARCs/pull/313)?
 
 ## Suggestion: 
 
