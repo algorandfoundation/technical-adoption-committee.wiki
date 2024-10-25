@@ -7,19 +7,8 @@
 - [ARC-65 AVM Run Time Errors](https://github.com/algorandfoundation/ARCs/pull/315)
 - [ARC-62 ASA Circulating Supply](https://github.com/algorandfoundation/ARCs/blob/main/ARCs/arc-0062.md)
 
-## Suggestion: 
-
-Remove this part  from ARC-26's Extensions (78 & 79)
-```
-algorandurn     = "algorand://" algorandaddress [ "?" algorandparams ]
-algorandaddress = *base32
-algorandparams  = algorandparam [ "&" algorandparams ]
-algorandparam   = [ amountparam / labelparam / noteparam / assetparam / otherparam ]
-amountparam     = "amount=" *digit
-labelparam      = "label=" *qchar
-assetparam      = "asset=" *digit
-noteparam       = (xnote | note)
-xnote           = "xnote=" *qchar
-note            = "note=" *qchar
-otherparam      = char *qchar [ "=" *qchar ]
-```
+## Action:
+- When working with an extension, we don't want to duplicate information that is part of the extended ARC.
+- ARC-62 is finalized
+- Fees for URI scheme might be defined based on the current chain fees and not based on a number.
+- ARC-65 still needs some work to not avoid flooding the byte size of contracts
