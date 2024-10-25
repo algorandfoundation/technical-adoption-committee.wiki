@@ -12,3 +12,4 @@
 - ARC-62 is finalized
 - Fees for URI scheme might be defined based on the current chain fees and not based on a number.
 - ARC-65 still needs some work to not avoid flooding the byte size of contracts
+- An issue is raised to discuss the max size of applications (currently 8k) https://github.com/algorand/go-algorand/issues/6155#issue-2614560438
