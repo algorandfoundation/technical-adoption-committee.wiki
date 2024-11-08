@@ -29,3 +29,32 @@ The cons:
 
 A Proof of concept is available here: 
 https://github.com/SudoWeezy/asa_box/tree/main/projects
+
+## Following up on the discussion
+
+[ARC-65] will be moved to the last call status next week.
+[ARC-78/79] will be discussed Async
+A new ARC will be created for clients to have URIs to query 
+
+Applications' Data: 
+* Local
+* Global
+* Box
+* Teal?
+
+ASA information:
+* Creator
+* Manager
+* Reserve
+* Clawback
+* Freeze
+* AssetName
+* UnitName
+* Total
+* Decimals
+* DefaultFrozen
+* URL
+* MetaDataHash
+
+We will take as examples what has been done with ARC 26, 78, 79, and [did](https://github.com/algorandfoundation/did-algo/blob/main/SPEC.md)
+
