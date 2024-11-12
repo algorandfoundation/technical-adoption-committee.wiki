@@ -32,7 +32,7 @@ https://github.com/SudoWeezy/asa_box/tree/main/projects
 
 ## Following up on the discussion
 
-[ARC-65] will be moved to the last call status next week.
+[ARC-65] will be moved to the last call status next week if [ARC-56](https://github.com/algorandfoundation/ARCs/pull/258) is also moving forward 
 [ARC-78/79] will be discussed Async
 A new ARC will be created for clients to have URIs to query 
 
