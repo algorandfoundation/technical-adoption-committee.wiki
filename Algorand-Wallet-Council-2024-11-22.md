@@ -13,10 +13,13 @@
 - ARC-59 [ASA Inbox Router](https://github.com/algorandfoundation/ARCs/blob/main/ARCs/arc-0059.md) Supported by Pera
 - ARC-78 [URI scheme, keyreg Transactions extension](https://github.com/algorandfoundation/ARCs/blob/main/ARCs/arc-0078.md) Supported by Pera
 - Defly extension coming soon 
-- UseWallet v4 coming 
-
-Proper definition of what an MVP wallet should look like (Create a gDoc ASYNC)
-(Should we create it as a library, how should the user Experience be..)
-How much of it should be open source (KMS or more)
 
 NB: Some projects/devs need help for useWallet.
+
+## How to improve the wallets overall
+Proper definition of what an MVP wallet should look like (Create a gDoc ASYNC)
+Should we create it as a library? 
+How should the user Experience be?
+How much of it should be open source? (KMS or more)
+
+
