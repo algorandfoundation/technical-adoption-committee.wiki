@@ -1,5 +1,5 @@
 1. Algokit Utils release:
-- ARC-56 (Draft) [Extended App Description](https://github.com/algorandfoundation/ARCs/pull/258) is now finalized.
+- ARC-56 [Extended App Description](https://github.com/algorandfoundation/ARCs/pull/258) is now finalized.
 
 2. URI Scheme:
 - ARC-79 [URI scheme, App NoOp call extension](https://github.com/algorandfoundation/ARCs/blob/main/ARCs/arc-0079.md) is now finalized.
