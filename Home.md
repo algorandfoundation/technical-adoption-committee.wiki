@@ -25,7 +25,7 @@ Welcome to the technical-adoption-committee wiki!
 - [Algorand-Wallet-Council-2024-01-10](https://github.com/algorandfoundation/technical-adoption-committee/wiki/Algorand-Wallet-Council-2024-12-06)
 
 # Developper Council, Meeting Notes
-- [Developper-Council-2024-12-06](https://github.com/algorandfoundation/technical-adoption-committee/wiki/Developer-Council-2025-01-10)
+- [Developper-Council-2024-01-10](https://github.com/algorandfoundation/technical-adoption-committee/wiki/Developer-Council-2025-01-10)
 
 
 # ATAC (Algorand Technical Adoption Committee), Meeting Notes
