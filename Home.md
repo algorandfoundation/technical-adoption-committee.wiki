@@ -1,5 +1,8 @@
 Welcome to the technical-adoption-committee wiki!
 
+# Developper Council, Meeting Notes
+- [Developper-Council-2024-01-10](https://github.com/algorandfoundation/technical-adoption-committee/wiki/Developer-Council-2025-01-10)
+
 # Algorand Wallet Council, Meeting Notes
 - [Algorand-Wallet-Council-2024-01-19](https://github.com/algorandfoundation/technical-adoption-committee/wiki/Algorand-Wallet-Council-2024-01-19)
 - [Algorand-Wallet-Council-2024-02-02](https://github.com/algorandfoundation/technical-adoption-committee/wiki/Algorand-Wallet-Council-2024-02-02)
@@ -23,9 +26,6 @@ Welcome to the technical-adoption-committee wiki!
 - [Algorand-Wallet-Council-2024-11-08](https://github.com/algorandfoundation/technical-adoption-committee/wiki/Algorand-Wallet-Council-2024-11-08)
 - [Algorand-Wallet-Council-2024-11-22](https://github.com/algorandfoundation/technical-adoption-committee/wiki/Algorand-Wallet-Council-2024-11-22)
 - [Algorand-Wallet-Council-2024-01-10](https://github.com/algorandfoundation/technical-adoption-committee/wiki/Algorand-Wallet-Council-2024-12-06)
-
-# Developper Council, Meeting Notes
-- [Developper-Council-2024-01-10](https://github.com/algorandfoundation/technical-adoption-committee/wiki/Developer-Council-2025-01-10)
 
 
 # ATAC (Algorand Technical Adoption Committee), Meeting Notes
