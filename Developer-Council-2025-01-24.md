@@ -2,12 +2,13 @@
 
 ## ARCs in Last Call that did not receive complaints and should be finalized by 15/02/2025:
 - **ARC-0027**: [Provider Message Schema](https://github.com/algorandfoundation/ARCs/pull/272)
-- **ARC-0053**: [Decentralized, Self-declared, & Verifiable Tokens, Collections, & Metadata](https://github.com/algorandfoundation/ARCs/pull/244)
 - **ARC-0082**: [Querying blockchain information using a URI format](https://github.com/algorandfoundation/ARCs/pull/324)
 
 ---
 
 ## ARC in Last Call that might need some refinement:
+### **ARC-0053**: [Decentralized, Self-declared, & Verifiable Tokens, Collections, & Metadata](https://github.com/algorandfoundation/ARCs/pull/244)
+- Waiting to get a review of the implementation of [ARC-40](https://github.com/algorandfoundation/ARCs/pull/280/files) before moving forward
 ### **ARC-0071**: [Soulbound ASA NFT](https://github.com/algorandfoundation/ARCs/pull/179)
 Questions were raised regarding Soul Bound ASAs (SBAs) terminology and functionality:
 
