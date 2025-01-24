@@ -28,7 +28,7 @@ Questions were raised regarding Soul Bound ASAs (SBAs) terminology and functiona
 
 ---
 
-## ARC Reference Implementation
+## Reference Implementation
 
 We need to define the requirements (via gDocs):
 
