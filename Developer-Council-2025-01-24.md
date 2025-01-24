@@ -15,8 +15,8 @@ Questions were raised regarding Soul Bound ASAs (SBAs) terminology and functiona
    - The ARC should consistently use the term **Soul Bound ASA (SBA)** rather than **Soul Bound Token** for clarity.
 
 2. **Current Types of SBAs**:  
-   - **Issued**: SBAs created but not yet associated with a wallet.  
-   - **Held/Claimed**: SBAs already associated with a wallet.
+   - **Issued**
+   - **Held/Claimed**
 
 3. **Opt-out Mechanism**:  
    - Currently, both types of SBAs can be opted out of by sending a **Close-Out Transaction**.  
