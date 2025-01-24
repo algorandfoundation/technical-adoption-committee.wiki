@@ -34,7 +34,7 @@ We need to define the requirements (via gDocs):
 
 - **Stakeholders for Creation**: Determine who should create the reference implementation (Authors, Projects, Foundation).  
 - **Stakeholders for Maintenance**: Define who will maintain it (Authors, Projects, Foundation).  
-- **Stakeholder Categorization**: Differentiate between users and wallets (e.g., users may write to an ARC, while wallets may read from it).  
+- **Stakeholder Categorization**: Differentiate between users and wallets (e.g., For the same ARC, users may write, while wallets may read).  
 - **Mandatory Elements**: Define mandatory components (e.g., Python, TypeScript, tests).  
 - **Status for Implementation**: Include statuses? such as Draft, Final, Audited, Deprecated.
 - **Prioritization**: Decide what should be prioritized, such as Interface ARCs that refer to Applications.  
