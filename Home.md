@@ -2,6 +2,7 @@ Welcome to the technical-adoption-committee wiki!
 
 # Developper Council, Meeting Notes
 - [Developper-Council-2025-01-10](https://github.com/algorandfoundation/technical-adoption-committee/wiki/Developer-Council-2025-01-10)
+- [Developper-Council-2025-01-24](https://github.com/algorandfoundation/technical-adoption-committee/wiki/Developer-Council-2025-01-24)
 
 # Algorand Wallet Council, Meeting Notes
 - [Algorand-Wallet-Council-2024-01-19](https://github.com/algorandfoundation/technical-adoption-committee/wiki/Algorand-Wallet-Council-2024-01-19)
