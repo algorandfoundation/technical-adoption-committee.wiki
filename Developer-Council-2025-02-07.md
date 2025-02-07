@@ -1,4 +1,4 @@
-# Developer Council Meeting – Proposed Agenda  
+# Developer Council Meeting – Meeting Notes
 
 ## ARC in Discussion  
 
