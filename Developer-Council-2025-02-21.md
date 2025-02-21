@@ -1,6 +1,4 @@
-# notes
-
-Releases:
+## Releases:
 
 * AlgoKit-Utils / Client-Generator / Puya / ...
 > New documentation and examples will come with the newest dev portal End of the quarter.
@@ -10,7 +8,7 @@ Releases:
 * UseWallet v4
 > Templates from Algokit use it.
 
-ARC Updates:
+## ARC Updates:
 * A new PR for the IDLE State (Any ARC in `FINAL` or `LIVING`, if the ecosystem has not widely adopted it within 12 months.)https://github.com/algorandfoundation/ARCs/pull/335
 * An Issue will be open for a future ARC from Tiny Man for Assets metadata & liquidity discoverability (Which will need to be compliant with the current ARC-62), a 
 
