@@ -10,7 +10,7 @@
 
 ## ARC Updates:
 * A new PR for the IDLE State (Any ARC in `FINAL` or `LIVING`, if the ecosystem has not widely adopted it within 12 months.)https://github.com/algorandfoundation/ARCs/pull/335
-* An Issue will be open for a future ARC from Tiny Man for Assets metadata & liquidity discoverability (Which will need to be compliant with the current ARC-62), a 
+* An Issue will be open for a future ARC from Tiny Man for Assets metadata & liquidity discoverability (Which will need to be compliant with the current ARC-62)
 
 * ARC-81: [Partkey integrity hash](https://github.com/algorandfoundation/ARCs/pull/327) need review before merging
 * ARC-71: [Soulbound ASA NFT](https://github.com/algorandfoundation/ARCs/pull/332)[ – Last PR](https://github.com/algorandfoundation/ARCs/pull/332) review before finalization
