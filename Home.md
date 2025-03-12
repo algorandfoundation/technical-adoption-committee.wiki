@@ -2,6 +2,7 @@ Welcome to the technical-adoption-committee wiki!
 
 # Developper Council, Meeting Notes
 - [Developper-Council-2025-03-07](https://github.com/algorandfoundation/technical-adoption-committee/wiki/Developer-Council-2025-03--07)
+-[Developper-Council-2025-02-21](https://github.com/algorandfoundation/technical-adoption-committee/wiki/Developer-Council-2025-02-21)
 - [Developper-Council-2025-02-07](https://github.com/algorandfoundation/technical-adoption-committee/wiki/Developer-Council-2025-02-07)
 - [Developper-Council-2025-01-24](https://github.com/algorandfoundation/technical-adoption-committee/wiki/Developer-Council-2025-01-24)
 - [Developper-Council-2025-01-10](https://github.com/algorandfoundation/technical-adoption-committee/wiki/Developer-Council-2025-01-10)
