@@ -13,7 +13,7 @@
 - Idea proposed: Create an ARC similar to ARC-73 to add a method interface that displays a list of ARCs followed by the associated app.
 
 **Open Discussions:** 
-Async Communication Channel for ARC Discussions
+Async Communication Channel for Dev Council Discussions
 - The discussion is still ongoing, with GitHub Discussions currently being favored.
 - We aim to finalize the decision during the Developer Retreat in early April.
 
