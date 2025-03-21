@@ -1,5 +1,3 @@
-Developer Council – Meeting Notes
-
 **ARCs Updates**
 - [ARC-52] Contextual Wallet API
 [Pull Request](https://github.com/algorandfoundation/ARCs/pull/239)
