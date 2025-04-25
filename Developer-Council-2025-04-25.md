@@ -1,7 +1,6 @@
 # Key Decision: Council’s Refocused Goals
 
-
-​## Discussion
+## Discussion
 
 Discussions should be centered around repositories from ​the algorand/algorand-foundation​(ARC, Algokit, AVM ...).
 
