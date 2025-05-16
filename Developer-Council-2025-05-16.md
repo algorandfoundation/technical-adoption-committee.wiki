@@ -1,25 +1,15 @@
-Timeline for legacy DevPortal deprecation
-→ When will the previous developer portal be shut down?
-No deadline 
+## Dev Portal
 
-New DevPortal – API content accuracy
-→ Fergal raised a concern about references to features in the API that are not yet live.
-HOW 
+- We should have a clear deadline for closing the old website.  
+- We should check if every API endpoint listed on the new website works (notably the issue with the box-prefix endpoint).
 
+## xGov Council Applications
 
-I want to add the following item
-xGov Council applications
-→ Just a quick reminder that applications are still open.
+- Only 13 applicants for the gov council so far.  
+- We should spread the word about council applications to attract the best candidates possible.  
+- Some concerns have been raised about the tasks-to-compensation ratio.
 
+## xASA
 
-Is there any PR that has been merge the last. 2 weeks in one of our repos that is worth mentioning?
-
-Algokit Core
-
-Update on x ASA
-flag in xfer 
-
-x ASA Smart contract 
-
-John leaving 
-
+- Proposal to add a flag to `Axfer` transactions indicating that the asset is non-standard (e.g., contract-based like ARC-200 or ARC-72), enabling greater customizability while still allowing easy integration in wallets and dApps with minimal developer effort.
+- We still need a clearly defined list of use cases before moving forward with implementation.
