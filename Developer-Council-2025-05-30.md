@@ -1,4 +1,4 @@
-Finalization of [ARC-81 (Participation Key Integrity Hash)](https://github.com/algorandfoundation/ARCs/pull/327)
+## Finalization of [ARC-81 (Participation Key Integrity Hash)](https://github.com/algorandfoundation/ARCs/pull/327)
 
 
 Purpose: ARC-81 introduces a human-readable integrity hash for participation keys used in Algorand’s consensus protocol.
@@ -6,7 +6,7 @@ Purpose: ARC-81 introduces a human-readable integrity hash for participation key
 Problem it solves: Helps node operators ensure the integrity of participation keys, preventing silent errors when registering keys for consensus.
 
 
-Presentation of [ARC-84 (ASA-Compatible Smart Contract Tokens)](https://github.com/algorandfoundation/ARCs/pull/341)
+## Presentation of [ARC-84 (ASA-Compatible Smart Contract Tokens)](https://github.com/algorandfoundation/ARCs/pull/341)
 
 
 The new approach was well-received by the​ council
