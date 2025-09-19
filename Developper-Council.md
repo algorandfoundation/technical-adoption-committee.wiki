@@ -1,0 +1,13 @@
+# Developper Council, Meeting Notes
+- [Developper-Council-2025-09-19](https://github.com/algorandfoundation/technical-adoption-committee/wiki/Developer-Council-2025-09-19)
+- [Developper-Council-2025-08-22](https://github.com/algorandfoundation/technical-adoption-committee/wiki/Developer-Council-2025-08-22)
+- [Developper-Council-2025-07-25](https://github.com/algorandfoundation/technical-adoption-committee/wiki/Developer-Council-2025-07-25)
+- [Developper-Council-2025-05-30](https://github.com/algorandfoundation/technical-adoption-committee/wiki/Developer-Council-2025-05-30)
+- [Developper-Council-2025-05-16](https://github.com/algorandfoundation/technical-adoption-committee/wiki/Developer-Council-2025-05-16)
+- [Developper-Council-2025-04-25](https://github.com/algorandfoundation/technical-adoption-committee/wiki/Developer-Council-2025-04-25)
+- [Developper-Council-2025-03-21](https://github.com/algorandfoundation/technical-adoption-committee/wiki/Developer-Council-2025-03-21)
+- [Developper-Council-2025-03-07](https://github.com/algorandfoundation/technical-adoption-committee/wiki/Developer-Council-2025-03-07)
+- [Developper-Council-2025-02-21](https://github.com/algorandfoundation/technical-adoption-committee/wiki/Developer-Council-2025-02-21)
+- [Developper-Council-2025-02-07](https://github.com/algorandfoundation/technical-adoption-committee/wiki/Developer-Council-2025-02-07)
+- [Developper-Council-2025-01-24](https://github.com/algorandfoundation/technical-adoption-committee/wiki/Developer-Council-2025-01-24)
+- [Developper-Council-2025-01-10](https://github.com/algorandfoundation/technical-adoption-committee/wiki/Developer-Council-2025-01-10)
