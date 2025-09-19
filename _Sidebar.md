@@ -1,4 +1,6 @@
-# Developper Council, Meeting Notes
+# Meeting Notes
+## Developper Council 
+
 - [Developper-Council-2025-09-19](https://github.com/algorandfoundation/technical-adoption-committee/wiki/Developer-Council-2025-09-19)
 - [Developper-Council-2025-08-22](https://github.com/algorandfoundation/technical-adoption-committee/wiki/Developer-Council-2025-08-22)
 - [Developper-Council-2025-07-25](https://github.com/algorandfoundation/technical-adoption-committee/wiki/Developer-Council-2025-07-25)
@@ -12,7 +14,7 @@
 - [Developper-Council-2025-01-24](https://github.com/algorandfoundation/technical-adoption-committee/wiki/Developer-Council-2025-01-24)
 - [Developper-Council-2025-01-10](https://github.com/algorandfoundation/technical-adoption-committee/wiki/Developer-Council-2025-01-10)
 
-# Algorand Wallet Council, Meeting Notes
+## Algorand Wallet Council
 - [Algorand-Wallet-Council-2024-01-19](https://github.com/algorandfoundation/technical-adoption-committee/wiki/Algorand-Wallet-Council-2024-01-19)
 - [Algorand-Wallet-Council-2024-02-02](https://github.com/algorandfoundation/technical-adoption-committee/wiki/Algorand-Wallet-Council-2024-02-02)
 - [Algorand-Wallet-Council-2024-02-16](https://github.com/algorandfoundation/technical-adoption-committee/wiki/Algorand-Wallet-Council-2024-02-16)
