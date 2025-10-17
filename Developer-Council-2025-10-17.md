@@ -2,6 +2,8 @@ Here’s the current agenda for our upcoming Algorand Developer Council meeting:
 
 [ARC-89-PR](https://github.com/algorandfoundation/ARCs/pull/358) — ASA Metadata Registry Update 
 [ARC-90-PR](https://github.com/algorandfoundation/ARCs/pull/358) — URI Scheme merge & network selection
+Make mainnet optional 
+
 [ARC-60-PR](https://github.com/algorandfoundation/ARCs/pull/357) — Wallet Arbitrary Signing API Update 
 If we have time:
 
@@ -18,3 +20,11 @@ which would be mainnet-v1.0 for eg
 
 
 I prefer ID only, not hash, unless there is a strong security argument. It's nice for things to work on the local network when the hash isn't known in advance.
+
+
+arguably - if you're tracking assets across multipe networks you already have to namespace literally everything in your system.
+I wouldn't be mixing testnet ASA IDs with mainnet ASA IDs in the same database 
+
+
+FWIW with our did method we use testnet/mainnet label and then have a “custom” label that is used for private networks or local net (which in the spec defines no check occurs)
+
