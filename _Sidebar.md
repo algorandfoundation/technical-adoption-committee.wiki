@@ -1,6 +1,8 @@
 # Meeting Notes
 ## Developer Council 
 
+
+- [Developer-Council-2026-02-06](https://github.com/algorandfoundation/technical-adoption-committee/wiki/Developer-Council-2026-02-06)
 - [Developer-Council-2026-01-09](https://github.com/algorandfoundation/technical-adoption-committee/wiki/Developer-Council-2026-01-09)
 - [Developer-Council-2025-12-12](https://github.com/algorandfoundation/technical-adoption-committee/wiki/Developer-Council-2025-12-12)
 - [Developer-Council-2025-11-28](https://github.com/algorandfoundation/technical-adoption-committee/wiki/Developer-Council-2025-11-28)
